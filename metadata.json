@@ -1,0 +1,6 @@
+{
+  "name": "Brijesh Cafe",
+  "description": "Digital menu, table ordering via WhatsApp (8433600283), UPI payments (8689953371), itemized bill generation, and table reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
